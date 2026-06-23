@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOTOLAB – Photography Store Since 1991</title>
+    <link
+      rel="shortcut icon"
+      href="assets/images/fav-icon.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i
+            class="bi bi-aperture me-1"
+            style="font-size: 1.5rem; vertical-align: middle"
+          ></i>
+          FOTO<span>LAB</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html"
+                ><i class="bi bi-house me-1"></i>Home</a
+              >
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="products.html"
+                data-bs-toggle="dropdown"
+                role="button"
+              >
+                <i class="bi bi-grid me-1"></i>Products
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=cameras"
+                    ><i class="bi bi-camera-fill me-2 text-accent"></i
+                    >Cameras</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=lenses"
+                    ><i class="bi bi-circle-half me-2 text-accent"></i>Camera
+                    Lenses</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=audio"
+                    ><i class="bi bi-mic-fill me-2 text-accent"></i>Pro Audio</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=memory"
+                    ><i class="bi bi-sd-card-fill me-2 text-accent"></i>Memory
+                    Cards & Media</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=tripods"
+                    ><i class="bi bi-distribute-vertical me-2 text-accent"></i
+                    >Tripods & Supports</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=lighting"
+                    ><i class="bi bi-lightbulb-fill me-2 text-accent"></i
+                    >Lighting & Studio</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=bags"
+                    ><i class="bi bi-bag-fill me-2 text-accent"></i>Camera Bags
+                    & Cases</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html?cat=misc"
+                    ><i class="bi bi-puzzle-fill me-2 text-accent"></i>Misc
+                    Accessories</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html"
+                ><i class="bi bi-info-circle me-1"></i>About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html"
+                ><i class="bi bi-telephone me-1"></i>Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section style="padding: 0">
+      <div
+        id="heroCarousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="hero-slide slide-1">
+              <div class="container">
+                <div class="hero-content">
+                  <span class="hero-eyebrow"
+                    ><i class="bi bi-award me-2"></i>Est. 2000 · Photography
+                    Experts</span
+                  >
+                  <h1 class="hero-title">
+                    Capture Every<br /><span>Perfect Moment</span>
+                  </h1>
+                  <p class="hero-desc">
+                    Premium cameras, lenses and accessories from the world's
+                    leading brands. Expert advice, unmatched selection.
+                  </p>
+                  <div class="d-flex gap-3 flex-wrap">
+                    <a href="products.html" class="btn-accent"
+                      ><i class="bi bi-bag me-2"></i>Shop Now</a
+                    >
+                    <a href="about.html" class="btn-outline-accent"
+                      ><i class="bi bi-info-circle me-2"></i>Our Story</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="hero-slide slide-2">
+              <div class="container">
+                <div class="hero-content">
+                  <span class="hero-eyebrow"
+                    ><i class="bi bi-stars me-2"></i>New Arrivals 2024</span
+                  >
+                  <h1 class="hero-title">
+                    Pro Gear for<br /><span>Serious Shooters</span>
+                  </h1>
+                  <p class="hero-desc">
+                    From DSLR to mirrorless, handycams to studio lighting —
+                    everything a professional photographer needs under one roof.
+                  </p>
+                  <div class="d-flex gap-3 flex-wrap">
+                    <a href="products.html" class="btn-accent"
+                      ><i class="bi bi-grid me-2"></i>Explore Products</a
+                    >
+                    <a href="contact.html" class="btn-outline-accent"
+                      ><i class="bi bi-geo-alt me-2"></i>Find Our Store</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="categories">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Shop by <span>Category</span></h2>
+          <div class="accent-line mx-auto"></div>
+          <p class="section-subtitle">Click any category to browse products</p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=cameras" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-camera-fill"></i>
+                </div>
+                <h6>Cameras</h6>
+                <small>DSLR · Mirrorless · Film</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=lenses" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-circle-half"></i>
+                </div>
+                <h6>Lenses</h6>
+                <small>Prime · Zoom · Macro</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=audio" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap"><i class="bi bi-mic-fill"></i></div>
+                <h6>Pro Audio</h6>
+                <small>Mics · Recorders · Mixers</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=memory" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-sd-card-fill"></i>
+                </div>
+                <h6>Memory Cards</h6>
+                <small>SD · CF · USB</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=tripods" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-distribute-vertical"></i>
+                </div>
+                <h6>Tripods</h6>
+                <small>Monopods · Heads · Clamps</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=lighting" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-lightbulb-fill"></i>
+                </div>
+                <h6>Lighting & Studio</h6>
+                <small>Flashes · Softboxes</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=bags" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap"><i class="bi bi-bag-fill"></i></div>
+                <h6>Camera Bags</h6>
+                <small>Backpacks · Cases · Straps</small>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-sm-4 col-md-3">
+            <a href="products.html?cat=misc" class="text-decoration-none">
+              <div class="cat-card fade-in">
+                <div class="cat-icon-wrap">
+                  <i class="bi bi-puzzle-fill"></i>
+                </div>
+                <h6>Misc Accessories</h6>
+                <small>Filters · Batteries · More</small>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promoBanner">
+      <div class="container">
+        <div class="curtain-stage" id="curtainStage">
+          <div class="curtain-panel curtain-left"></div>
+          <div class="curtain-panel curtain-right"></div>
+          <div class="promo-reveal-content">
+            <span class="promo-badge"
+              ><i class="bi bi-lightning-charge-fill"></i>Limited Time
+              Offer</span
+            >
+            <div class="promo-camera-pop"><i class="bi bi-camera2"></i></div>
+            <h3 class="promo-title">New Cameras Just Dropped</h3>
+            <p class="promo-text">
+              Be among the first to shoot with this season's hottest mirrorless
+              arrivals — save up to 15% this week only.
+            </p>
+            <a href="products.html" class="btn-accent"
+              ><i class="bi bi-rocket-takeoff me-2"></i>Grab the Deal</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-6 fade-in">
+            <h2 class="section-title">About <span>FOTOLAB</span></h2>
+            <div class="accent-line"></div>
+            <p class="about-lead">
+              <i class="bi bi-quote text-accent me-1"></i>Since 1991, FOTOLAB
+              has been Karachi's go-to destination for photographers of every
+              level — from curious beginners to working professionals.
+            </p>
+            <p class="about-lead">
+              What started as a small camera counter has grown into a full
+              photography ecosystem: premium bodies, glass, lighting, audio and
+              accessories from the world's most trusted brands, backed by
+              genuinely knowledgeable staff who actually use this gear.
+            </p>
+            <a href="about.html" class="btn-outline-accent mt-2"
+              ><i class="bi bi-arrow-right-circle me-2"></i>Read Our Full
+              Story</a
+            >
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="about-stat fade-in">
+                  <div class="number">25+</div>
+                  <div class="label">
+                    <i class="bi bi-calendar3 me-1"></i>Years Experience
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="about-stat fade-in">
+                  <div class="number">5K+</div>
+                  <div class="label">
+                    <i class="bi bi-people-fill me-1"></i>Happy Customers
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="about-stat fade-in">
+                  <div class="number">500+</div>
+                  <div class="label">
+                    <i class="bi bi-camera2 me-1"></i>Products in Stock
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="about-stat fade-in">
+                  <div class="number">10+</div>
+                  <div class="label">
+                    <i class="bi bi-patch-check-fill me-1"></i>Trusted Brands
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="why-item fade-in">
+              <div class="why-icon"><i class="bi bi-truck"></i></div>
+              <div>
+                <h6>Nationwide Delivery</h6>
+                <p>Fast, secure shipping to every city in Pakistan.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="why-item fade-in">
+              <div class="why-icon"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <h6>Genuine & Warrantied</h6>
+                <p>100% authentic gear with official brand warranty.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="why-item fade-in">
+              <div class="why-icon"><i class="bi bi-headset"></i></div>
+              <div>
+                <h6>Expert Advice</h6>
+                <p>Real photographers helping you pick the right gear.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <i class="bi bi-quote testimonial-decor"></i>
+      <div class="container position-relative">
+        <div class="text-center mb-5">
+          <h2 class="section-title">What Our <span>Customers Say</span></h2>
+          <div class="accent-line mx-auto"></div>
+          <p class="section-subtitle">Real feedback from real photographers</p>
+        </div>
+
+        <div class="testimonial-summary reveal-up">
+          <div class="trs-score">
+            <div class="trs-score-number">4.9</div>
+            <div class="trs-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+              ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+              ><i class="bi bi-star-fill"></i>
+            </div>
+            <div class="trs-count">
+              <i class="bi bi-people-fill me-1"></i>1,240+ verified reviews
+            </div>
+          </div>
+          <div class="trs-bars">
+            <div class="trs-bar-row">
+              <span class="trs-bar-label"
+                >5 <i class="bi bi-star-fill"></i
+              ></span>
+              <div class="trs-bar-track">
+                <div class="trs-bar-fill" data-width="92"></div>
+              </div>
+              <span class="trs-bar-pct">92%</span>
+            </div>
+            <div class="trs-bar-row">
+              <span class="trs-bar-label"
+                >4 <i class="bi bi-star-fill"></i
+              ></span>
+              <div class="trs-bar-track">
+                <div class="trs-bar-fill" data-width="6"></div>
+              </div>
+              <span class="trs-bar-pct">6%</span>
+            </div>
+            <div class="trs-bar-row">
+              <span class="trs-bar-label"
+                >3 <i class="bi bi-star-fill"></i
+              ></span>
+              <div class="trs-bar-track">
+                <div class="trs-bar-fill" data-width="1"></div>
+              </div>
+              <span class="trs-bar-pct">1%</span>
+            </div>
+            <div class="trs-bar-row">
+              <span class="trs-bar-label"
+                >2 <i class="bi bi-star-fill"></i
+              ></span>
+              <div class="trs-bar-track">
+                <div class="trs-bar-fill" data-width="1"></div>
+              </div>
+              <span class="trs-bar-pct">&lt;1%</span>
+            </div>
+            <div class="trs-bar-row">
+              <span class="trs-bar-label"
+                >1 <i class="bi bi-star-fill"></i
+              ></span>
+              <div class="trs-bar-track">
+                <div class="trs-bar-fill" data-width="0"></div>
+              </div>
+              <span class="trs-bar-pct">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide testimonial-carousel"
+          data-bs-ride="carousel"
+          data-bs-interval="6500"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-md-4 reveal-left">
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      Bought my first mirrorless camera here and the staff
+                      genuinely walked me through every option. No pressure,
+                      just honest advice.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Ayesha Khan</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-camera me-1"></i>Hobbyist Photographer
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4 reveal-up" style="transition-delay: 0.15s">
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      FOTOLAB is my go-to for studio lighting. Fair prices,
+                      genuine products, and they always have the latest Godox
+                      gear in stock.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Hassan Raza</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-camera-video me-1"></i>Studio Owner
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="col-md-4 reveal-right"
+                  style="transition-delay: 0.3s"
+                >
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-half"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      Ordered a tripod and a backpack online — delivered in two
+                      days, perfectly packed. The compare tool on the site
+                      helped me decide fast too.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Sara Malik</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-airplane me-1"></i>Travel Vlogger
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-md-4 reveal-left">
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      Picked up the Godox AD600 Pro for a destination wedding
+                      shoot — recycled fast, held up to direct sun, and the team
+                      even showed me HSS settings on the spot.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Bilal Ahmed</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-flower1 me-1"></i>Wedding Photographer
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4 reveal-up" style="transition-delay: 0.15s">
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      Their Rode mic selection saved my YouTube channel's audio
+                      quality overnight. Friendly staff, zero upselling, just
+                      straight answers.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Fatima Noor</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-camera-reels me-1"></i>Content Creator
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="col-md-4 reveal-right"
+                  style="transition-delay: 0.3s"
+                >
+                  <div class="testimonial-card">
+                    <span class="verified-badge"
+                      ><i class="bi bi-patch-check-fill"></i>Verified</span
+                    >
+                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                    <div class="testimonial-stars">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">
+                      Found a mint Yashica MF-2 here for my film collection —
+                      properly tested before sale and priced fairly. A rare find
+                      in Karachi.
+                    </p>
+                    <div class="testimonial-person">
+                      <div class="testimonial-avatar">
+                        <i class="bi bi-person-fill"></i>
+                      </div>
+                      <div>
+                        <div class="testimonial-name">Usman Tariq</div>
+                        <div class="testimonial-role">
+                          <i class="bi bi-film me-1"></i>Film Photography
+                          Enthusiast
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="0"
+              class="active"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="1"
+            ></button>
+          </div>
+        </div>
+
+        <div class="testimonial-nav">
+          <button
+            class="testimonial-arrow"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+            title="Previous"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button
+            class="testimonial-arrow"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+            title="Next"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <i class="bi bi-aperture me-1"></i>FOTO<span>LAB</span>
+            </div>
+            <p class="footer-tagline">
+              Your trusted photography partner since 1991.
+            </p>
+            <p
+              style="color: var(--muted); font-size: 0.83rem; margin-top: 14px"
+            >
+              Premium cameras, lenses & accessories — with expert advice every
+              step of the way.
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a href="" class="social-icon" title="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="" class="social-icon" title="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="" class="social-icon" title="YouTube"
+                ><i class="bi bi-youtube"></i
+              ></a>
+              <a href="" class="social-icon" title="WhatsApp"
+                ><i class="bi bi-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-heading">Products</h6>
+            <ul class="footer-links">
+              <li>
+                <a href="products.html?cat=cameras"
+                  ><i class="bi bi-camera-fill"></i>Cameras</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=lenses"
+                  ><i class="bi bi-circle-half"></i>Lenses</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=audio"
+                  ><i class="bi bi-mic-fill"></i>Pro Audio</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=memory"
+                  ><i class="bi bi-sd-card-fill"></i>Memory Cards</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=tripods"
+                  ><i class="bi bi-distribute-vertical"></i>Tripods</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-heading">More</h6>
+            <ul class="footer-links">
+              <li>
+                <a href="products.html?cat=lighting"
+                  ><i class="bi bi-lightbulb-fill"></i>Lighting</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=bags"
+                  ><i class="bi bi-bag-fill"></i>Camera Bags</a
+                >
+              </li>
+              <li>
+                <a href="products.html?cat=misc"
+                  ><i class="bi bi-puzzle-fill"></i>Accessories</a
+                >
+              </li>
+              <li>
+                <a href="about.html"
+                  ><i class="bi bi-info-circle"></i>About Us</a
+                >
+              </li>
+              <li>
+                <a href="contact.html"
+                  ><i class="bi bi-telephone"></i>Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h6 class="footer-heading">Brands We Carry</h6>
+            <div class="d-flex flex-wrap gap-2">
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >CANON</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >NIKON</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >SONY</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >YASHICA</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >FUJIFILM</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >SANDISK</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >MANFROTTO</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >RODE</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >GODOX</span
+              >
+              <span
+                style="
+                  background: var(--dark);
+                  border: 1px solid var(--bdr);
+                  color: var(--muted);
+                  font-size: 0.75rem;
+                  padding: 4px 10px;
+                  border-radius: 2px;
+                  letter-spacing: 1px;
+                "
+                >LOWEPRO</span
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="footer-bottom d-flex justify-content-between flex-wrap gap-2"
+        >
+          <span
+            ><i class="bi bi-c-circle me-1"></i>2025 FOTOLAB. All rights
+            reserved.</span
+          >
+          <span
+            ><i class="bi bi-calendar3 me-1"></i>Established 2000 · Karachi,
+            Pakistan</span
+          >
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <button id="backToTop" onclick="scrollToTop()">
+      <i class="bi bi-chevron-up"></i>
+    </button>
+  </body>
+</html>
